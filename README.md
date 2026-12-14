@@ -1,4 +1,4 @@
-# PixelVault
+# Pixica Hub
 
 A React-based stock media search application that allows users to search, browse, and save high-quality stock images and videos using the **Unsplash** and **Pexels APIs**.
 
